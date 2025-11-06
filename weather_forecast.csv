@@ -1,0 +1,5 @@
+Date,City,Condition,Temperature,WindSpeed,Precipitation,Severity
+2025-11-06,Phoenix,Clear,30,12,0,Low
+2025-11-07,Phoenix,Heavy Rain,26,18,95,High
+2025-11-08,Phoenix,Cyclone Warning,24,90,100,Severe
+2025-11-09,Phoenix,Cloudy,29,14,10,Low
